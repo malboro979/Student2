@@ -1,0 +1,35 @@
+.body {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 100vh; /
+}
+album-container {
+  display: flex; /* Включаем Flexbox */
+    flex-wrap: wrap; /* Разрешаем перенос картинок на новую строку */
+    justify-content: space-around; /* Распределяем картинки по горизонтали */
+    align-items: center; /* Центрируем картинки по вертикали */
+    width: 100%;
+    min-height: 100vh; /* Задаем минимальную высоту, чтобы фон заполнял весь экран */
+   
+}
+.album-title {
+  margin-bottom: 20px; /* Отступ под заголовком */
+  display: flex;
+  flex-wrap: wrap; /* Позволяет картинкам переноситься на новую строку, если не хватает места */
+  justify-content: center
+}
+
+.image-row {
+  display: flex;
+  flex-wrap: wrap; /* Позволяет картинкам переноситься на новую строку, если не хватает места */
+  justify-content: center; /* Центрирует изображения в строке */
+  gap: 10px; /* Расстояние между картинками */
+}
+
+.image-row img {
+  width: 200px; /* Ограничивает максимальную ширину картинки */
+  height: 200px;     /* Сохраняет пропорции */
+  border-radius: 20px;
+  margin: 10px;
+}
